@@ -140,25 +140,25 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
 .annotation-law b{color:var(--brand-purple);}
 .annotation-biz{font-size:11px;line-height:1.5;padding:7px 10px;background:var(--green-light);border-radius:var(--radius);color:var(--green);margin-top:8px;font-weight:500;}
 .anno-close{position:absolute;top:10px;right:10px;width:22px;height:22px;border-radius:50%;border:none;background:var(--bg);color:var(--text-muted);cursor:pointer;font-size:11px;}
-/* MESSENGER */
-.msg-fab{position:fixed;bottom:24px;right:24px;z-index:400;width:54px;height:54px;border-radius:50%;background:var(--brand-blue);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;color:white;box-shadow:0 6px 20px rgba(74,85,200,0.4);transition:all 0.2s;}
-.msg-fab:hover{transform:translateY(-2px);}
-.msg-fab-badge{position:absolute;top:-2px;right:-2px;background:var(--red);color:white;font-size:10px;font-weight:700;min-width:19px;height:19px;border-radius:100px;display:flex;align-items:center;justify-content:center;border:2px solid var(--white);padding:0 4px;}
-.msg-panel{position:fixed;bottom:90px;right:24px;z-index:400;width:306px;max-height:420px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);display:none;flex-direction:column;overflow:hidden;}
-.msg-panel.open{display:flex;}
-.msg-panel-hdr{padding:13px 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;}
-.msg-panel-title{font-family:var(--font-head);font-size:15px;font-weight:700;}
-.msg-panel-close{border:none;background:var(--bg);border-radius:50%;width:24px;height:24px;cursor:pointer;font-size:12px;color:var(--text-muted);}
-.msg-list{flex:1;overflow-y:auto;padding:6px;}
-.msg-row{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:var(--radius);cursor:pointer;transition:background 0.15s;}
-.msg-row:hover{background:var(--bg);}
+
+
+
+
+
+
+
+
+
+
+
+
 .msg-av{width:40px;height:40px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-size:12px;font-weight:700;color:white;position:relative;}
 .msg-dot{position:absolute;bottom:0;right:0;width:10px;height:10px;border-radius:50%;background:var(--green);border:2px solid var(--white);}
-.msg-name{font-size:13px;font-weight:600;color:var(--text-primary);}
-.msg-preview{font-size:11px;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px;}
-.msg-meta{margin-left:auto;text-align:right;flex-shrink:0;}
-.msg-time{font-size:10px;color:var(--text-muted);}
-.msg-unread{background:var(--brand-blue);color:white;font-size:10px;font-weight:700;min-width:17px;height:17px;border-radius:100px;display:inline-flex;align-items:center;justify-content:center;margin-top:3px;padding:0 4px;}
+
+
+
+
+
 
 
 /* PROFILE COVER */
@@ -894,7 +894,7 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
     <button class="nav-item" onclick="window.location='inrcliq-home.html'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="nav-item-label">Home</span><div class="nav-tooltip">Home</div></button>
     <button class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 21l-4.35-4.35" /><circle cx="11" cy="11" r="8"/></svg><span class="nav-item-label">Explore</span><div class="nav-tooltip">Explore</div></button>
     <button class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" /><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span class="nav-item-label">Notifications</span><span class="nav-badge">4</span><div class="nav-tooltip">Notifications</div></button>
-    <button class="nav-item" onclick="toggleMessenger()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="nav-item-label">Messages</span><span class="nav-badge">3</span><div class="nav-tooltip">Messages</div></button>
+    <button class="nav-item" onclick="window.location='inrcliq-messages.html'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="nav-item-label">Messages</span><span class="nav-badge">3</span><div class="nav-tooltip">Messages</div></button>
     <button class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" /><polyline points="16 17 21 12 16 7" /><line x1="21" y1="12" x2="9" y2="12"/></svg><span class="nav-item-label">Purchases</span><div class="nav-tooltip">Purchases</div></button>
     <button class="nav-item nav-item-profile" onclick="window.location='inrcliq-profile-own.html'">
       <div class="nav-pf-av" style="background:linear-gradient(135deg,#6B21A8,#1D4ED8);"><img src="taylor-swift.webp" style="width:100%;height:100%;object-fit:cover;border-radius:50%;" onerror="this.style.display='none'">TS</div>
@@ -941,11 +941,10 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
 </div>
 <div class="main">
 
-  <div class="mobile-header"><div class="mobile-header-logo">INRCLIQ<span>.</span></div><div style="display:flex;gap:8px;"><button class="mobile-icon-btn" onclick="toggleMessenger()"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></button></div></div>
+  <div class="mobile-header"><div class="mobile-header-logo">INRCLIQ<span>.</span></div><div style="display:flex;gap:8px;"><button class="mobile-icon-btn" onclick="window.location='inrcliq-messages.html'"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></button></div></div>
   <div class="profile-cover" style="background:linear-gradient(135deg,#DC2626,#9333EA);">
     
     <div class="cover-overlay"></div>
-    <button style="position:absolute;bottom:14px;right:16px;display:flex;align-items:center;gap:7px;background:linear-gradient(135deg,#4A55C8,#6B5DD3);color:white;padding:9px 20px;border-radius:100px;font-size:13px;font-weight:700;cursor:pointer;border:none;font-family:var(--font-head);">⭐ Subscribe from $4.99/mo</button>
     
   </div>
   <div class="profile-info fu1">
@@ -1029,24 +1028,14 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
   </div></div>
 
 </div>
-<button class="msg-fab" onclick="toggleMessenger()">
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-  <span class="msg-fab-badge">3</span>
-</button>
-<div class="msg-panel" id="messenger-panel">
-  <div class="msg-panel-hdr"><div class="msg-panel-title">Messages</div><button class="msg-panel-close" onclick="toggleMessenger()">&#x2715;</button></div>
-  <div class="msg-list">
-    <div class="msg-row"><div style="width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#7C3AED,#EC4899);display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-size:13px;font-weight:700;color:white;overflow:hidden;flex-shrink:0;">JL</div><div><div class="msg-name">Jennifer Lopez</div><div class="msg-preview">Thank you for subscribing!</div></div><div class="msg-meta"><div class="msg-time">2m</div><div class="msg-unread">2</div></div></div>
-    <div class="msg-row"><div style="width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#EC4899,#8B5CF6);display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-size:13px;font-weight:700;color:white;overflow:hidden;flex-shrink:0;">DL</div><div><div class="msg-name">Dua Lipa</div><div class="msg-preview">New album dropping Friday &#x1F3B5;</div></div><div class="msg-meta"><div class="msg-time">1h</div><div class="msg-unread">1</div></div></div>
-    <div class="msg-row"><div style="width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#DC2626,#9333EA);display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-size:13px;font-weight:700;color:white;overflow:hidden;flex-shrink:0;">BM</div><div><div class="msg-name">Bruno Mars</div><div class="msg-preview">You: that show was incredible</div></div><div class="msg-meta"><div class="msg-time">2d</div></div></div>
-  </div>
-</div>
+
+
 <script>
 
 function toggleNav(){var n=document.getElementById('main-nav'),m=document.querySelector('.main');n.classList.toggle('collapsed');if(m)m.style.marginLeft=n.classList.contains('collapsed')?'64px':'var(--nav-w)';}
-function toggleMessenger(){document.getElementById('messenger-panel').classList.toggle('open');}
+
 document.addEventListener('click',function(e){
-  if(!e.target.closest('.msg-fab')&&!e.target.closest('.msg-panel')){var p=document.getElementById('messenger-panel');if(p)p.classList.remove('open');}
+  
   if(!e.target.closest('.kebab-wrap')){var m=document.getElementById('kebab-menu');if(m)m.classList.remove('open');}
 });
 function toggleLike(btn){btn.classList.toggle('liked');var s=btn.querySelector('svg');btn.classList.contains('liked')?(s.setAttribute('fill','currentColor'),btn.style.color='var(--red)'):(s.setAttribute('fill','none'),btn.style.color='');}

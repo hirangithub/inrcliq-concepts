@@ -31,23 +31,23 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
 .nav-profile-sub{font-size:11px;color:var(--brand-blue);font-weight:600;}
 .nav.collapsed .nav-logo-text{opacity:0;width:0;pointer-events:none;}
 .nav.collapsed .nav-profile-info{opacity:0;width:0;}
-.msg-fab{position:fixed;bottom:24px;right:24px;z-index:400;width:54px;height:54px;border-radius:50%;background:var(--brand-blue);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;color:white;box-shadow:0 6px 20px rgba(74,85,200,0.4);transition:all 0.2s;}
-.msg-fab-badge{position:absolute;top:-2px;right:-2px;background:var(--red);color:white;font-size:10px;font-weight:700;min-width:19px;height:19px;border-radius:100px;display:flex;align-items:center;justify-content:center;border:2px solid var(--white);padding:0 4px;}
-.msg-panel{position:fixed;bottom:90px;right:24px;z-index:400;width:306px;max-height:420px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);display:none;flex-direction:column;overflow:hidden;}
-.msg-panel.open{display:flex;}
-.msg-panel-hdr{padding:13px 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;}
-.msg-panel-title{font-family:var(--font-head);font-size:15px;font-weight:700;}
-.msg-panel-close{border:none;background:var(--bg);border-radius:50%;width:24px;height:24px;cursor:pointer;font-size:12px;color:var(--text-muted);}
-.msg-list{flex:1;overflow-y:auto;padding:6px;}
-.msg-row{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:var(--radius);cursor:pointer;transition:background 0.15s;}
-.msg-row:hover{background:var(--bg);}
+
+
+
+
+
+
+
+
+
+
 .msg-av{width:40px;height:40px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-size:12px;font-weight:700;color:white;position:relative;}
 .msg-dot{position:absolute;bottom:0;right:0;width:10px;height:10px;border-radius:50%;background:var(--green);border:2px solid var(--white);}
-.msg-name{font-size:13px;font-weight:600;color:var(--text-primary);}
-.msg-preview{font-size:11px;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px;}
-.msg-meta{margin-left:auto;text-align:right;flex-shrink:0;}
-.msg-time{font-size:10px;color:var(--text-muted);}
-.msg-unread{background:var(--brand-blue);color:white;font-size:10px;font-weight:700;min-width:17px;height:17px;border-radius:100px;display:inline-flex;align-items:center;justify-content:center;margin-top:3px;padding:0 4px;}
+
+
+
+
+
 .live-dot{width:6px;height:6px;border-radius:50%;background:var(--green);display:inline-block;animation:pulse 2s infinite;}
 
 
@@ -60,9 +60,9 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
 
 @media(max-width:768px){}
 .main{margin-left:var(--nav-w);flex:1;min-width:0;position:relative;transition:margin-left 0.25s cubic-bezier(0.4,0,0.2,1);}
-.opt-switcher{position:absolute;top:14px;right:20px;z-index:50;display:flex;gap:3px;background:var(--white);border:1px solid var(--border);border-radius:100px;padding:4px;box-shadow:0 2px 10px rgba(0,0,0,0.1);}
-.opt-btn{padding:6px 14px;border-radius:100px;font-size:11px;font-weight:700;border:none;cursor:pointer;font-family:var(--font-head);background:transparent;color:var(--text-muted);transition:all 0.15s;}
-.opt-btn.active{background:var(--brand-blue);color:white;}
+
+
+
 .ring-strip{background:var(--white);border-bottom:1px solid var(--border);padding:10px 20px 14px;display:flex;align-items:flex-end;gap:14px;overflow-x:auto;scrollbar-width:none;flex-shrink:0;}
 .ring-strip::-webkit-scrollbar{display:none;}
 .ring-item{display:flex;flex-direction:column;align-items:center;gap:5px;flex-shrink:0;}
@@ -187,7 +187,7 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
 .mobile-header-logo span{color:var(--brand-blue);}
 .mobile-icon-btn{width:32px;height:32px;border-radius:50%;background:var(--bg);border:none;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--text-secondary);}
 @media(max-width:960px){.feed-side{display:none;}}
-@media(max-width:768px){html,body{height:auto;overflow:auto;}.nav{display:none;}.main{margin-left:0!important;padding-bottom:64px;}.mobile-nav{display:block;}.mobile-header{display:flex;}.ring-strip,.feed-filters,.feed-col{padding-left:14px;padding-right:14px;}.opt-switcher{top:auto;bottom:76px;right:12px;}}
+@media(max-width:768px){html,body{height:auto;overflow:auto;}.nav{display:none;}.main{margin-left:0!important;padding-bottom:64px;}.mobile-nav{display:block;}.mobile-header{display:flex;}.ring-strip,.feed-filters,.feed-col{padding-left:14px;padding-right:14px;}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
 .fu1{animation:fadeUp 0.3s 0.05s ease forwards;opacity:0;}
 .fu2{animation:fadeUp 0.3s 0.10s ease forwards;opacity:0;}
@@ -225,9 +225,12 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
 .yt-track{display:flex;flex-direction:column;transition:transform 0.4s cubic-bezier(0.4,0,0.2,1);will-change:transform;}
 /* Each slide fills the stage height; one centred at a time */
 .yt-slide{height:100vh;display:flex;align-items:center;justify-content:center;position:relative;flex-shrink:0;gap:14px;padding:0 0 0 12px;}
-.yt-card{width:min(420px,calc(100% - 80px));height:min(86vh,760px);border-radius:14px;overflow:hidden;position:relative;background:#15131f;display:flex;flex-direction:column;}
+.yt-card{width:min(420px,calc(100% - 80px));max-height:88vh;border-radius:14px;overflow:hidden;position:relative;background:#15131f;display:flex;flex-direction:column;}
+.yt-card.type-video,.yt-card.type-short,.yt-card.type-photo{height:min(86vh,760px);}
+.yt-card.type-text,.yt-card.type-poll{height:auto;max-height:86vh;}
 .yt-media{flex:1;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;}
-.yt-media-text,.yt-media-poll{background:#15131f;align-items:stretch;}
+.yt-media-text,.yt-media-poll{background:#15131f;align-items:stretch;flex:none;}
+.yt-card.type-text .yt-text-card,.yt-card.type-poll .yt-poll-card{height:auto;min-height:300px;}
 .yt-play{width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,0.92);display:flex;align-items:center;justify-content:center;}
 .yt-media-badge{position:absolute;top:14px;left:14px;background:rgba(0,0,0,0.55);color:white;padding:4px 11px;border-radius:100px;font-size:11px;font-weight:600;z-index:3;}
 .yt-short-badge{position:absolute;top:14px;right:14px;background:#DC2626;color:white;font-size:10px;font-weight:700;padding:3px 9px;border-radius:5px;letter-spacing:0.04em;z-index:3;}
@@ -265,6 +268,63 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
   .yt-rail{gap:16px;}
   .yt-rail-ico{width:44px;height:44px;}
 }
+
+/* Option D — clean ring + green dot (PO synthesis) */
+
+
+
+
+
+
+
+
+/* Text/Poll: info flows below content instead of overlaying */
+.yt-card.type-text .yt-info,.yt-card.type-poll .yt-info{position:relative;background:#1a1825;border-top:1px solid rgba(255,255,255,0.08);}
+.yt-card.type-text .yt-text-card{padding-bottom:18px;}
+.yt-card.type-poll .yt-poll-card{padding-bottom:18px;}
+
+/* Active now presence list (in Messages panel) */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Option D ring states (clean) */
+.ring-border.d-ring-unseen{background:linear-gradient(135deg,#6366F1,#A855F7,#EC4899);}
+.ring-border.d-ring-seen{background:#C9C7C2;}
+.ring-border.d-ring-none{background:transparent;}
+.ring-border.d-ring-none .ring-border-inner{padding:1px;}
+.ring-online.d-dot{width:14px;height:14px;background:#22C55E;border:2.5px solid var(--white);}
+.ring-item.d-clickable{cursor:pointer;}
+.ring-item.d-dm{cursor:pointer;}
+.ring-item.d-clickable .ring-av-wrap{transition:transform 0.15s;}
+.ring-item.d-dm .ring-av-wrap{transition:transform 0.15s;}
+.ring-item.d-clickable:hover .ring-av-wrap{transform:scale(1.07);}
+.ring-item.d-dm:hover .ring-av-wrap{transform:scale(1.07);}
+
+/* Ring scroller with arrows, no scrollbar */
+.ring-section{position:relative;display:flex;align-items:center;background:var(--white);border-bottom:1px solid var(--border);padding:0 8px;}
+.ring-strip{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;scroll-behavior:smooth;padding:12px 8px 14px;flex:1;align-items:flex-start;}
+.ring-strip::-webkit-scrollbar{display:none;}
+.ring-arrow{flex-shrink:0;width:32px;height:32px;border-radius:50%;border:1px solid var(--border);background:var(--white);cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--text-secondary);box-shadow:0 2px 8px rgba(0,0,0,0.08);transition:all 0.15s;z-index:5;}
+.ring-arrow:hover{background:var(--bg);color:var(--text-primary);}
+.ring-arrow:disabled{opacity:0.3;cursor:default;}
+@media(max-width:768px){.ring-arrow{display:none;}}
 </style></head><body>
 <nav class="nav" id="main-nav">
   <div class="nav-logo" onclick="toggleNav()"><div class="nav-logo-mark">I</div><span class="nav-logo-text">INRCLIQ<span>.</span></span><svg class="nav-collapse-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg></div>
@@ -272,7 +332,7 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
     <button class="nav-item active" onclick="window.location='inrcliq-home.html'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="nav-item-label">Home</span><div class="nav-tooltip">Home</div></button>
     <button class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 21l-4.35-4.35" /><circle cx="11" cy="11" r="8"/></svg><span class="nav-item-label">Explore</span><div class="nav-tooltip">Explore</div></button>
     <button class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" /><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span class="nav-item-label">Notifications</span><span class="nav-badge">4</span><div class="nav-tooltip">Notifications</div></button>
-    <button class="nav-item" onclick="toggleMessenger()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="nav-item-label">Messages</span><span class="nav-badge">3</span><div class="nav-tooltip">Messages</div></button>
+    <button class="nav-item" onclick="window.location='inrcliq-messages.html'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="nav-item-label">Messages</span><span class="nav-badge">3</span><div class="nav-tooltip">Messages</div></button>
     <button class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" /><polyline points="16 17 21 12 16 7" /><line x1="21" y1="12" x2="9" y2="12"/></svg><span class="nav-item-label">Purchases</span><div class="nav-tooltip">Purchases</div></button>
     <button class="nav-item nav-item-profile" onclick="window.location='inrcliq-profile-own.html'">
       <div class="nav-pf-av" style="background:linear-gradient(135deg,#6B21A8,#1D4ED8);"><img src="taylor-swift.webp" style="width:100%;height:100%;object-fit:cover;border-radius:50%;" onerror="this.style.display='none'">TS</div>
@@ -297,7 +357,7 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
   <div class="yt-stage">
     <div class="yt-track" id="yt-track">
     <div class="yt-slide" id="yt-0" data-idx="0">
-      <div class="yt-card">
+      <div class="yt-card type-video">
         <div class="yt-media yt-media-video" style="background:linear-gradient(135deg,#6B21A8,#1D4ED8)">
           <div class="yt-play"><svg width="30" height="30" viewBox="0 0 24 24" fill="rgba(0,0,0,0.75)"><polygon points="5 3 19 12 5 21 5 3"/></svg></div>
         <div class="yt-media-badge">🎬 Video</div>
@@ -336,7 +396,7 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
       </div>
     </div>
     <div class="yt-slide" id="yt-1" data-idx="1">
-      <div class="yt-card">
+      <div class="yt-card type-photo">
         <div class="yt-media yt-media-photo" style="background:linear-gradient(135deg,#7C3AED,#EC4899)">
           <div style="font-size:120px;opacity:0.25;">💃</div>
         <div class="yt-photo-cap"><div style="font-size:24px;font-weight:700;font-family:var(--font-head);">Rehearsal Day</div><div style="font-size:14px;opacity:0.8;margin-top:6px;">Something BIG is coming ✨</div></div>
@@ -376,7 +436,7 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
       </div>
     </div>
     <div class="yt-slide" id="yt-2" data-idx="2">
-      <div class="yt-card">
+      <div class="yt-card type-text">
         <div class="yt-media yt-media-text" style="">
           <div class="yt-text-card">Writing new songs in a cabin in Suffolk this week.<br><br>No phone. No schedule. Just a guitar and a notebook. 🎸✍️<br><br>This is how the best ones happen.<br><br>Will share something Friday.</div>
         <div class="yt-media-badge">📝 Text</div>
@@ -415,7 +475,7 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
       </div>
     </div>
     <div class="yt-slide" id="yt-3" data-idx="3">
-      <div class="yt-card">
+      <div class="yt-card type-video">
         <div class="yt-media yt-media-video" style="background:linear-gradient(135deg,#DC2626,#9333EA)">
           <div class="yt-play"><svg width="30" height="30" viewBox="0 0 24 24" fill="rgba(0,0,0,0.75)"><polygon points="5 3 19 12 5 21 5 3"/></svg></div>
         <div class="yt-media-badge">🎬 Video</div><div class="yt-lock">🔒 Subscribers only</div>
@@ -454,7 +514,7 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
       </div>
     </div>
     <div class="yt-slide" id="yt-4" data-idx="4">
-      <div class="yt-card">
+      <div class="yt-card type-poll">
         <div class="yt-media yt-media-poll" style="">
           <div class="yt-poll-card">
           <div class="yt-poll-q">Which era hits different? 🎤</div>
@@ -499,7 +559,7 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
       </div>
     </div>
     <div class="yt-slide" id="yt-5" data-idx="5">
-      <div class="yt-card">
+      <div class="yt-card type-short">
         <div class="yt-media yt-media-short" style="background:linear-gradient(135deg,#EC4899,#8B5CF6)">
           <div class="yt-play"><svg width="30" height="30" viewBox="0 0 24 24" fill="rgba(0,0,0,0.75)"><polygon points="5 3 19 12 5 21 5 3"/></svg></div>
         <div class="yt-media-badge">🎬 Short</div><div class="yt-short-badge">SHORT</div>
@@ -563,37 +623,150 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
 
 <div class="main">
 
-  <div class="mobile-header"><div class="mobile-header-logo">INRCLIQ<span>.</span></div><div style="display:flex;gap:8px;"><button class="mobile-icon-btn" onclick="toggleMessenger()"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></button></div></div>
-  <div class="ring-strip fu1" id="rings-option-a">
-    <div class="ring-item"><div class="ring-add-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div><div class="ring-label you">Your post</div></div>
-    <div class="ring-item" ><div class="ring-av-wrap"><div class="ring-crown">&#x1F451;</div><div class="ring-border grad"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#6B21A8,#1D4ED8);"><img src="taylor-swift.webp" style="width:100%;height:100%;object-fit:cover;border-radius:50%;" onerror="this.style.display='none'">TS</div></div></div><div class="ring-online"></div><div class="ring-type" style=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div></div><div class="ring-label">Taylor S.</div></div>
-    <div class="ring-item" ><div class="ring-av-wrap"><div class="ring-crown">&#x1F451;</div><div class="ring-border grad"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#7C3AED,#EC4899);">JL</div></div></div><div class="ring-online"></div><div class="ring-type" style=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5" fill="currentColor" stroke="none"/><polyline points="21 15 16 10 5 21"/></svg></div></div><div class="ring-label">Jennifer</div></div>
-    <div class="ring-item" ><div class="ring-av-wrap"><div class="ring-crown">&#x1F451;</div><div class="ring-border grad"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#DC2626,#9333EA);">BM</div></div></div><div class="ring-type" style=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div></div><div class="ring-label">Bruno M.</div></div>
-    <div class="ring-item" ><div class="ring-av-wrap"><div class="ring-border grad"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#EC4899,#8B5CF6);">DL</div></div></div><div class="ring-type" style=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M15 10l4.553-2.069A1 1 0 0 1 21 8.845v6.31a1 1 0 0 1-1.447.894L15 14M3 8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8z"/></svg></div></div><div class="ring-label">Dua Lipa</div></div>
-    <div class="ring-item" ><div class="ring-av-wrap"><div class="ring-border grad"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#D97706,#DC2626);">AG</div></div></div><div class="ring-type" style=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div></div><div class="ring-label">Ariana</div></div>
-    <div class="ring-item" ><div class="ring-av-wrap"><div class="ring-border seen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#166534,#15803D);">ED</div></div></div><div class="ring-online"></div></div><div class="ring-label" style="color:var(--text-muted);">Ed S.</div></div>
-    <div class="ring-item" ><div class="ring-av-wrap"><div class="ring-border seen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#0369A1,#0891B2);">SS</div></div></div></div><div class="ring-label" style="color:var(--text-muted);">Sam S.</div></div>
+  <div class="mobile-header"><div class="mobile-header-logo">INRCLIQ<span>.</span></div><div style="display:flex;gap:8px;"><button class="mobile-icon-btn" onclick="window.location='inrcliq-messages.html'"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></button></div></div>
+          <div class="ring-section fu1">
+    <button class="ring-arrow ring-arrow-l" id="ring-arrow-l" onclick="scrollRings(-1)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg></button>
+    <div class="ring-strip" id="rings-option-d">
+      <div class="ring-item"><div class="ring-add-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div><div class="ring-label you">Your Snap</div></div>
+      <div class="ring-item d-clickable" onclick="openStory(0)" title="Taylor — new Snap + online">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-unseen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#6B21A8,#1D4ED8);"><img src="taylor-swift.webp" style="width:100%;height:100%;object-fit:cover;border-radius:50%;" onerror="this.style.display='none'">TS</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">Taylor</div>
+      </div>
+      <div class="ring-item d-clickable" onclick="openStory(1)" title="Jennifer — new Snap + online">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-unseen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#7C3AED,#EC4899);">JL</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">Jennifer</div>
+      </div>
+      <div class="ring-item d-clickable" onclick="openStory(3)" title="Bruno — new Snap + online">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-unseen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#DC2626,#9333EA);">BM</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">Bruno</div>
+      </div>
+      <div class="ring-item d-clickable" onclick="openStory(5)" title="Dua — new Snap + online">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-unseen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#EC4899,#8B5CF6);">DL</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">Dua</div>
+      </div>
+      <div class="ring-item d-clickable" onclick="openStory(1)" title="Billie — new Snap + online">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-unseen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#0F766E,#14B8A6);">BE</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">Billie</div>
+      </div>
+      <div class="ring-item d-clickable" onclick="openStory(0)" title="Olivia — new Snap + online">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-unseen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#5B21B6,#8B5CF6);">OR</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">Olivia</div>
+      </div>
+      <div class="ring-item d-clickable" onclick="openStory(4)" title="Miley — new Snap + online">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-unseen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#BE123C,#F43F5E);">MC</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">Miley</div>
+      </div>
+      <div class="ring-item d-clickable" onclick="openStory(2)" title="Ed S. — watched + online">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-seen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#166534,#15803D);">ED</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">Ed S.</div>
+      </div>
+      <div class="ring-item d-clickable" onclick="openStory(4)" title="Ariana — watched + online">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-seen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#D97706,#DC2626);">AG</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">Ariana</div>
+      </div>
+      <div class="ring-item d-clickable" onclick="openStory(3)" title="Post M. — watched + online">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-seen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#3730A3,#6366F1);">PM</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">Post M.</div>
+      </div>
+      <div class="ring-item d-clickable" onclick="openStory(2)" title="SZA — watched + online">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-seen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#831843,#BE185D);">SZ</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">SZA</div>
+      </div>
+      <div class="ring-item d-clickable" onclick="openStory(0)" title="Drake — watched + offline">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-seen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#1E293B,#475569);">DR</div></div></div>
+          
+        </div>
+        <div class="ring-label">Drake</div>
+      </div>
+      <div class="ring-item d-clickable" onclick="openStory(2)" title="Adele — watched + offline">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-seen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#92400E,#D97706);">AD</div></div></div>
+          
+        </div>
+        <div class="ring-label">Adele</div>
+      </div>
+      <div class="ring-item d-clickable" onclick="openStory(5)" title="Lana — watched + offline">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-seen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#7C2D12,#C2410C);">LD</div></div></div>
+          
+        </div>
+        <div class="ring-label">Lana</div>
+      </div>
+      <div class="ring-item d-dm" onclick="window.location='inrcliq-messages.html?chat=sam'" title="Sam S. — online, tap to message">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-none"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#0369A1,#0891B2);">SS</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">Sam S.</div>
+      </div>
+      <div class="ring-item d-dm" onclick="window.location='inrcliq-messages.html?chat=weeknd'" title="The Weeknd — online, tap to message">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-none"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#7F1D1D,#B91C1C);">WK</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">The Weeknd</div>
+      </div>
+      <div class="ring-item d-dm" onclick="window.location='inrcliq-messages.html?chat=doja'" title="Doja — online, tap to message">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-none"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#4C1D95,#7C3AED);">DC</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">Doja</div>
+      </div>
+      <div class="ring-item d-dm" onclick="window.location='inrcliq-messages.html?chat=sam'" title="Harry — online, tap to message">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-none"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#0E7490,#06B6D4);">HS</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">Harry</div>
+      </div>
+      <div class="ring-item d-dm" onclick="window.location='inrcliq-messages.html?chat=weeknd'" title="Shawn — online, tap to message">
+        <div class="ring-av-wrap">
+          <div class="ring-border d-ring-none"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#065F46,#10B981);">SM</div></div></div>
+          <div class="ring-online d-dot"></div>
+        </div>
+        <div class="ring-label">Shawn</div>
+      </div>
+    </div>
+    <button class="ring-arrow ring-arrow-r" id="ring-arrow-r" onclick="scrollRings(1)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></button>
   </div>
-  <div class="ring-strip fu1" id="rings-option-b" style="display:none;">
-    <div class="ring-item"><div class="ring-add-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div><div class="ring-label you">Your post</div></div>
-    <div class="ring-item clickable" onclick="openStory(1)"><div class="ring-av-wrap"><div class="ring-border green-ring"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#6B21A8,#1D4ED8);"><img src="taylor-swift.webp" style="width:100%;height:100%;object-fit:cover;border-radius:50%;" onerror="this.style.display='none'">TS</div></div></div><div class="ring-type" style=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div></div><div class="ring-label">Taylor S.</div></div>
-    <div class="ring-item clickable" onclick="openStory(0)"><div class="ring-av-wrap"><div class="ring-border green-ring"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#7C3AED,#EC4899);">JL</div></div></div><div class="ring-type" style=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5" fill="currentColor" stroke="none"/><polyline points="21 15 16 10 5 21"/></svg></div></div><div class="ring-label">Jennifer</div></div>
-    <div class="ring-item clickable" onclick="openStory(2)"><div class="ring-av-wrap"><div class="ring-border green-ring"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#166534,#15803D);">ED</div></div></div><div class="ring-type" style=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div></div><div class="ring-label">Ed S.</div></div>
-    <div class="ring-item clickable" onclick="openStory(3)"><div class="ring-av-wrap"><div class="ring-border b-posted"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#DC2626,#9333EA);">BM</div></div></div><div class="ring-type" style="opacity:0.45;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div></div><div class="ring-label" style="color:var(--text-muted);">Bruno M.</div></div>
-    <div class="ring-item clickable" onclick="openStory(4)"><div class="ring-av-wrap"><div class="ring-border green-ring"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#D97706,#DC2626);">AG</div></div></div><div class="ring-type" style=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M15 10l4.553-2.069A1 1 0 0 1 21 8.845v6.31a1 1 0 0 1-1.447.894L15 14M3 8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8z"/></svg></div></div><div class="ring-label">Ariana</div></div>
-    <div class="ring-item clickable" onclick="openStory(5)"><div class="ring-av-wrap"><div class="ring-border b-posted"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#EC4899,#8B5CF6);">DL</div></div></div><div class="ring-type" style="opacity:0.45;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5" fill="currentColor" stroke="none"/><polyline points="21 15 16 10 5 21"/></svg></div></div><div class="ring-label" style="color:var(--text-muted);">Dua Lipa</div></div>
-    <div class="ring-item" ><div class="ring-av-wrap"><div class="ring-border seen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#0369A1,#0891B2);">SS</div></div></div></div><div class="ring-label" style="color:var(--text-muted);">Sam S.</div></div>
-  </div>
-  <div class="ring-strip fu1" id="rings-option-c" style="display:none;">
-    <div class="ring-item"><div class="ring-add-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div><div class="ring-label you">Your post</div></div>
-    <div class="ring-item" ><div class="ring-av-wrap"><div class="ring-border short-ring"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#6B21A8,#1D4ED8);"><img src="taylor-swift.webp" style="width:100%;height:100%;object-fit:cover;border-radius:50%;" onerror="this.style.display='none'">TS</div></div></div></div><div class="ring-label">Taylor S.</div></div>
-    <div class="ring-item" ><div class="ring-av-wrap"><div class="ring-border short-ring"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#7C3AED,#EC4899);">JL</div></div></div></div><div class="ring-label">Jennifer</div></div>
-    <div class="ring-item" ><div class="ring-av-wrap"><div class="ring-border short-ring"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#EC4899,#8B5CF6);">DL</div></div></div></div><div class="ring-label">Dua Lipa</div></div>
-    <div class="ring-item" ><div class="ring-av-wrap"><div class="ring-border short-ring"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#D97706,#DC2626);">AG</div></div></div></div><div class="ring-label">Ariana</div></div>
-    <div class="ring-item" ><div class="ring-av-wrap"><div class="ring-border seen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#DC2626,#9333EA);">BM</div></div></div></div><div class="ring-label" style="color:var(--text-muted);">Bruno M.</div></div>
-    <div class="ring-item" ><div class="ring-av-wrap"><div class="ring-border seen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#166534,#15803D);">ED</div></div></div></div><div class="ring-label" style="color:var(--text-muted);">Ed S.</div></div>
-    <div class="ring-item" ><div class="ring-av-wrap"><div class="ring-border seen"><div class="ring-border-inner"><div class="ring-av" style="background:linear-gradient(135deg,#0369A1,#0891B2);">SS</div></div></div></div><div class="ring-label" style="color:var(--text-muted);">Sam S.</div></div>
-  </div>
+  
+  
+  
   <div class="feed-filters fu1">
     <button class="feed-tab active" onclick="switchFeedTab(this)">All</button>
     <button class="feed-tab" onclick="switchFeedTab(this)">Videos</button>
@@ -639,22 +812,12 @@ body{font-family:var(--font-body);background:var(--bg);color:var(--text-primary)
   </div></div>
 
 </div>
-<button class="msg-fab" onclick="toggleMessenger()"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="msg-fab-badge">3</span></button>
-<div class="msg-panel" id="messenger-panel">
-  <div class="msg-panel-hdr"><div class="msg-panel-title">Messages</div><button class="msg-panel-close" onclick="toggleMessenger()">&#x2715;</button></div>
-  <div class="msg-list">
-    <div class="msg-row"><div style="width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#7C3AED,#EC4899);display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-size:13px;font-weight:700;color:white;overflow:hidden;flex-shrink:0;">JL</div><div><div class="msg-name">Jennifer Lopez</div><div class="msg-preview">Thank you for subscribing!</div></div><div class="msg-meta"><div class="msg-time">2m</div><div class="msg-unread">2</div></div></div>
-    <div class="msg-row"><div style="width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#EC4899,#8B5CF6);display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-size:13px;font-weight:700;color:white;overflow:hidden;flex-shrink:0;">DL</div><div><div class="msg-name">Dua Lipa</div><div class="msg-preview">New album Friday &#x1F3B5;</div></div><div class="msg-meta"><div class="msg-time">1h</div><div class="msg-unread">1</div></div></div>
-    <div class="msg-row"><div style="width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#DC2626,#9333EA);display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-size:13px;font-weight:700;color:white;overflow:hidden;flex-shrink:0;">BM</div><div><div class="msg-name">Bruno Mars</div><div class="msg-preview">You: that show was incredible</div></div><div class="msg-meta"><div class="msg-time">2d</div></div></div>
-  </div>
-</div>
-<div class="opt-switcher"><button id="ob-a" class="opt-btn active" onclick="switchOpt('a')">A</button><button id="ob-b" class="opt-btn" onclick="switchOpt('b')">B</button><button id="ob-c" class="opt-btn" onclick="switchOpt('c')">C</button></div>
 
 <script>
 function toggleNav(){var n=document.getElementById('main-nav'),m=document.querySelector('.main');n.classList.toggle('collapsed');if(m)m.style.marginLeft=n.classList.contains('collapsed')?'64px':'var(--nav-w)';}
-function toggleMessenger(){document.getElementById('messenger-panel').classList.toggle('open');var mp=document.getElementById('more-panel');if(mp)mp.classList.remove('open');}
 
-document.addEventListener('click',function(e){if(!e.target.closest('.msg-fab')&&!e.target.closest('.msg-panel')){var p=document.getElementById('messenger-panel');if(p)p.classList.remove('open');}if(!e.target.closest('[onclick*="toggleMore"]')&&!e.target.closest('.more-panel')){var mp=document.getElementById('more-panel');if(mp)mp.classList.remove('open');}if(!e.target.closest('.kebab-wrap')){var m=document.getElementById('kebab-menu');if(m)m.classList.remove('open');}});
+
+document.addEventListener('click',function(e){if(!e.target.closest('[onclick*="toggleMore"]')&&!e.target.closest('.more-panel')){var mp=document.getElementById('more-panel');if(mp)mp.classList.remove('open');}if(!e.target.closest('.kebab-wrap')){var m=document.getElementById('kebab-menu');if(m)m.classList.remove('open');}});
 function toggleLike(btn){btn.classList.toggle('liked');var s=btn.querySelector('svg');btn.classList.contains('liked')?(s.setAttribute('fill','currentColor'),btn.style.color='var(--red)'):(s.setAttribute('fill','none'),btn.style.color='');}
 function togglePlay(btn){var s=btn.querySelector('svg');s.innerHTML=s.innerHTML.includes('polygon')?'<rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/>':'<polygon points="5 3 19 12 5 21 5 3"/>';}
 function toggleKebab(){var m=document.getElementById('kebab-menu');if(m)m.classList.toggle('open');}
@@ -675,7 +838,6 @@ document.addEventListener('click',function(e){if(!e.target.closest('#more-trigge
 
 
 
-function switchOpt(o){['a','b','c'].forEach(function(x){var s=document.getElementById('rings-option-'+x);var b=document.getElementById('ob-'+x);if(s)s.style.display=x===o?'flex':'none';if(b){b.classList.toggle('active',x===o);b.style.background=x===o?'var(--brand-blue)':'transparent';b.style.color=x===o?'white':'var(--text-muted)';}});}
 
 
 var YT_TOTAL=6;var yt_cur=0;
@@ -720,5 +882,21 @@ document.addEventListener('keydown',function(e){
     setTimeout(function(){wheelLock=false;},500);
   },{passive:true});
 })();
+
+
+function scrollRings(dir){
+  var strip=document.getElementById('rings-option-d');
+  if(!strip)return;
+  strip.scrollBy({left:dir*320,behavior:'smooth'});
+  setTimeout(updateRingArrows,350);
+}
+function updateRingArrows(){
+  var strip=document.getElementById('rings-option-d');
+  var l=document.getElementById('ring-arrow-l'),r=document.getElementById('ring-arrow-r');
+  if(!strip||!l||!r)return;
+  l.disabled=strip.scrollLeft<=2;
+  r.disabled=strip.scrollLeft>=strip.scrollWidth-strip.clientWidth-2;
+}
+(function(){var s=document.getElementById('rings-option-d');if(s){s.addEventListener('scroll',updateRingArrows);updateRingArrows();}})();
 
 </script></body></html>
